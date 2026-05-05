@@ -1,0 +1,35 @@
+   <!DOCTYPE html>
+   <html>
+   <head>
+       <meta charset="utf-8">
+       <meta name="viewport" content="width=device-width,
+        initial-scale=1">
+       <link rel="stylesheet"href="mystyle.css"      
+        <title>my resume<\title
+   <\head>
+   <body>
+       <div class="resume">
+           <header>
+        <section class="contact">
+           <h2> contact info <\h2>
+           <p><strong>email: johndoe@gmail.com<\strong><\p>
+           <p><strong>mobile: 9876543210<\strong><\p>
+           <p><strong>website: <a href="
+           http:\\www.google.com">www.google.com<\a><\
+          strong><\p>
+      <\section>
+      <section class="skilkl">
+           <h2>
+               skills
+           <\h2>
+\          <div class="skills">
+               <em>HTML<\em>
+               <em>CSS<\em>
+               <em>PHP<\em>
+               <em>JAVASCRIPT<\EM>
+       <\section>
+       <>\div>
+   <body>
+   <html>        
+           
+         
